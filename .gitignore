@@ -1,0 +1,9 @@
+venv
+.env
+.db
+*.db
+pomidor_logs/
+__pycache__/
+*.pyc
+.DS_Store
+*.db
